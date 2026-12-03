@@ -1,0 +1,26 @@
+
+.quangcao {
+    width: 600px;
+    margin: 30px auto;
+    padding: 20px;
+    background: linear-gradient(to right, #C9A227, #A88618);
+    color: white;
+    box-shadow: 2px 2px 5px gray;
+}
+
+h2 {
+    text-align: center;
+    text-shadow: 2px 2px 3px gray;
+}
+
+img {
+    width: 180px;
+    float: right;
+    margin-left: 15px;
+    border: 2px solid white;
+}
+
+p {
+    text-align: justify;
+    line-height: 1.5;
+}
