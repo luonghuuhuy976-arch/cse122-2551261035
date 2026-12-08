@@ -1,0 +1,101 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eeeeee;
+    margin: 0;
+    padding: 20px;
+}
+
+.khung {
+    width: 900px;
+    margin: auto;
+    background-color: white;
+    padding: 25px;
+}
+
+h1 {
+    color: #263b8b;
+    font-size: 26px;
+}
+
+.gioi-thieu {
+    background-color: #f2f0ff;
+    border: 2px solid #a5a5d8;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.gioi-thieu ul {
+    line-height: 1.8;
+}
+
+.bang-mon-an {
+    background-color: #fff4df;
+    padding: 20px;
+    margin-top: 25px;
+}
+
+.bang-mon-an h2 {
+    text-align: center;
+    color: #b94b22;
+}
+
+.noi-dung {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.noi-dung img {
+    width: 250px;
+    height: 220px;
+    object-fit: contain;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+th {
+    background-color: #e64b16;
+    color: white;
+    padding: 12px;
+}
+
+td {
+    padding: 10px;
+    border-bottom: 1px solid #dddddd;
+}
+
+td:first-child {
+    text-align: center;
+    width: 60px;
+}
+
+tr:nth-child(even) {
+    background-color: #f4f4f4;
+}
+
+.ghi-chu {
+    font-size: 14px;
+    color: #555555;
+    margin-top: 15px;
+}
+
+h2 {
+    color: #222222;
+}
+
+h3 {
+    color: #333333;
+}
+
+ol, ul {
+    line-height: 1.8;
+}
