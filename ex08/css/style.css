@@ -1,0 +1,120 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eeeeee;
+    font-size: 13px;
+    color: #333333;
+}
+
+.khung {
+    width: 900px;
+    margin: 20px auto;
+    background-color: white;
+    border: 1px solid #cccccc;
+    padding: 15px;
+}
+
+header {
+    border-bottom: 2px solid #1668C1;
+    padding: 10px;
+    margin-bottom: 15px;
+}
+
+header h1 {
+    font-size: 20px;
+    color: #1668C1;
+}
+
+.noidung {
+    display: flex;
+    gap: 20px;
+}
+
+nav {
+    width: 180px;
+    flex-shrink: 0;
+}
+
+nav h3 {
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+nav ul {
+    list-style: none;
+}
+
+nav li {
+    margin-bottom: 8px;
+}
+
+nav a {
+    color: #1668C1;
+    text-decoration: none;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+main {
+    flex: 1;
+}
+
+section {
+    margin-bottom: 20px;
+}
+
+section h2 {
+    background-color: #1668C1;
+    color: white;
+    font-size: 14px;
+    padding: 7px;
+    margin-bottom: 10px;
+}
+
+article {
+    min-height: 90px;
+    margin-bottom: 15px;
+    overflow: auto;
+}
+
+article img {
+    width: 140px;
+    height: auto;
+    float: right;
+    margin-left: 10px;
+    margin-bottom: 5px;
+}
+
+article h3 {
+    color: #1668C1;
+    font-size: 13px;
+    margin-bottom: 5px;
+}
+
+article p {
+    line-height: 1.5;
+    text-align: justify;
+}
+
+.ve-dau {
+    display: block;
+    text-align: right;
+    color: #1668C1;
+    text-decoration: none;
+    margin-top: 10px;
+}
+
+.ve-dau:hover {
+    text-decoration: underline;
+}
